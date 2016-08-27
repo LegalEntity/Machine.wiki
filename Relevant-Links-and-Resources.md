@@ -6,24 +6,27 @@ Other homes of parts of the project:
 * https://law.mit.edu/automated-credit-union
 * http://computablelaw.org
 
-Potential longer term architecture resources:
-
-* https://ipfs.io
-* https://en.wikipedia.org/wiki/Graph_database
-* https://github.com/telehash/telehash.org
+## Potential Longer Term Architecture Resources:
 
 Clojure/Datomic AWS/Microservices Nubank Example FI Architectural Approach:
+
 * NuBank example modern architecture FI: https://www.youtube.com/watch?v=7lm3K8zVOdY
 * See: https://clojure.org and http://www.datomic.com (http://docs.datomic.com/clojure) and http://www.datomic.com/nubanks-story.html
 * Nubank architecture: http://www.thestrangeloop.com/2015/immutable-data-science-with-datomic-spark-and-kafka.html
 
 Automated Systems Resources:
+
+* https://en.wikipedia.org/wiki/Category:Distributed_computing_architecture and https://en.wikipedia.org/wiki/Autonomic_computing and https://en.wikipedia.org/wiki/Category:Inter-process_communication 
 * https://en.wikipedia.org/wiki/List_of_automation_protocols and https://en.wikipedia.org/wiki/Category:Automation
+* https://en.wikipedia.org/wiki/ZeroMQ and https://en.wikipedia.org/wiki/Category:Message-oriented_middleware and https://en.wikipedia.org/wiki/Category:Enterprise_application_integration and https://en.wikipedia.org/wiki/Autonomic_networking
 * https://github.com/LegalEntity/Machine/tree/gh-pages/ToScan
-* https://github.com/LegalEntity/Machine/tree/gh-pages/ToScan
-* https://www.openabm.org/models
 
 Parking Lot:
+
+* https://ipfs.io
+* https://www.openabm.org/models
+* https://en.wikipedia.org/wiki/Graph_database
+* https://github.com/telehash/telehash.org
 
 * https://distrowatch.com/dwres.php?resource=popularity
 * https://elementary.io/get-involved
