@@ -1,10 +1,10 @@
-Check out:
-
-Other homes of the project:
+Other homes of parts of the project:
 
 * https://github.com/HumanDynamics/loan-hack
 * https://github.com/HumanDynamics/BlockCreditUnion
 * https://github.com/HumanDynamics/automatrust
+* https://law.mit.edu/automated-credit-union
+* http://computablelaw.org
 
 For longer term architecture and project resources:
 
