@@ -15,7 +15,7 @@ Clojure/Datomic AWS/Microservices Nubank Example FI Architectural Approach:
 * Nubank architecture: http://www.thestrangeloop.com/2015/immutable-data-science-with-datomic-spark-and-kafka.html
 
 Automated Systems Resources:
-
+* https://en.m.wikipedia.org/wiki/Comparison_of_business_integration_software
 * https://en.wikipedia.org/wiki/Category:Distributed_computing_architecture and https://en.wikipedia.org/wiki/Autonomic_computing and https://en.wikipedia.org/wiki/Category:Inter-process_communication 
 * https://en.wikipedia.org/wiki/List_of_automation_protocols and https://en.wikipedia.org/wiki/Category:Automation
 * https://en.wikipedia.org/wiki/ZeroMQ and https://en.wikipedia.org/wiki/Category:Message-oriented_middleware and https://en.wikipedia.org/wiki/Category:Enterprise_application_integration and https://en.wikipedia.org/wiki/Autonomic_networking
