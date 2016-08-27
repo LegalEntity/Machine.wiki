@@ -16,8 +16,6 @@ Clojure/Datomic AWS/Microservices Nubank Example FI Architectural Approach:
 * NuBank example modern architecture FI: https://www.youtube.com/watch?v=7lm3K8zVOdY
 * See: https://clojure.org and http://www.datomic.com (http://docs.datomic.com/clojure) and http://www.datomic.com/nubanks-story.html
 * Nubank architecture: http://www.thestrangeloop.com/2015/immutable-data-science-with-datomic-spark-and-kafka.html
-* 
-* 
 
 Parking Lot:
 
@@ -26,24 +24,17 @@ Parking Lot:
 
 * Harmonized Development of Legal and Regulatory Systems for E-commerce in ... - United Nations. Economic and Social Commission for Asia and the Pacific - Google Books
 https://books.google.com/books?id=kzCCbZ-3s4EC&pg=PA50&lpg=PA50&dq=digital+legal+entity&source=bl&ots=Pf8CNZleVP&sig=Lt5OGTnbLWEl61uBu4BwaNiWidA&hl=en&sa=X&ved=0ahUKEwi5k_fzk-HOAhXKFh4KHZW9CYAQ6AEIPDAE#v=onepage&q=digital%20legal%20entity&f=false
-
 * Data diagnostics for legal entity, Cognitive data automation, Hierarchy data cleansing - Accelerator Solutions
 http://www.kingland.com/accelerator-solutions
-
 * Entity Legal | Drupal.org
 https://www.drupal.org/project/entity_legal
-
 * EntityKeeper: Entity Management, Data Organization, Legal Entity Visualization
 https://www.entitykeeper.com/
-
 * https://www.omgeo.com/page/global_lei_alert
 https://www.omgeo.com/page/global_lei_alert
-
-D2.13: Virtual Persons and Identities: Future of IDentity in the Information Society
+* D2.13: Virtual Persons and Identities: Future of IDentity in the Information Society
 http://www.fidis.net/resources/fidis-deliverables/identity-of-identity/d2600/doc/17/
-
 * Cooperative Corporation | Digital Media Law Project
 http://www.dmlp.org/legal-guide/cooperative-corporation
-
 * Digital Identity, an Emergent Legal Concept: The Role and Legal Nature of ... - Clare Linda Sullivan - Google Books
 https://books.google.com/books?id=DPn56Sl6bbIC&pg=PA49&lpg=PA49&dq=digital+legal+entity&source=bl&ots=olO9SubMrm&sig=5cLzb7FR1gVdqC8xorBv-pDHe64&hl=en&sa=X&ved=0ahUKEwi5k_fzk-HOAhXKFh4KHZW9CYAQ6AEIQzAG#v=onepage&q=digital%20legal%20entity&f=false
