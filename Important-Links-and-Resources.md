@@ -9,10 +9,13 @@
 
 ## Conceptual sketches of automated business entities 
 
-**The Original DAOHub** (also happen to be legal entities and autonomous)
+* **Q: What is an "Automated Legal Entity" Anyway?** 
+* **A: From the Project README.md: https://github.com/LegalEntity/Machine/blob/gh-pages/README.md
+* **A: From the Original DAOHub** (also happen to be legal entities and autonomous):
 * https://github.com/DAOhub/framework/wiki/Lions-and-CorpBots-and-DAOs---Oh-Wow!
 * https://github.com/DAOhub/framework/wiki/Potential-Success-Metrics
 * https://github.com/DAOhub/framework/wiki/Further-Clarifying-Expected-Prototype-Scenarios-and-Outcomes
+* **A: From the CorpBot.com Project**: (But I can't find my notes yet...stand by)
 
 **Relevant Legal Wrappers of Distributed Networks**
 * http://csrc.nist.gov/publications/drafts/nistir-7924/draft_nistir_7924.pdf
