@@ -6,7 +6,7 @@
 * https://law.mit.edu/automated-credit-union
 * http://computablelaw.org
 
-## Relevant conceptual sketches of automated business entities 
+## Conceptual sketches of automated business entities 
 
 **The Original DAOHub** (also happen to be legal entities and autonomous)
 * https://github.com/DAOhub/framework/wiki/Lions-and-CorpBots-and-DAOs---Oh-Wow!
