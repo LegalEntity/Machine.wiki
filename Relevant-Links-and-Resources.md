@@ -2,6 +2,7 @@
 
 * https://github.com/HumanDynamics/loan-hack
 * https://github.com/HumanDynamics/BlockCreditUnion
+* https://github.com/HumanDynamics/LegalEntity/wiki/Notional-Architectural-Approach
 * https://github.com/HumanDynamics/automatrust
 * https://law.mit.edu/automated-credit-union
 * http://computablelaw.org
