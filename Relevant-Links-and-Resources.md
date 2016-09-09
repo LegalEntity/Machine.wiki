@@ -34,6 +34,10 @@ Parking Lot:
 * https://github.com/HumanDynamics/LegalEntity/wiki/Notional-Architectural-Approach
 * http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2485711&download=yes
 
+* http://csrc.nist.gov/publications/drafts/nistir-7924/draft_nistir_7924.pdf
+* http://idfederation.org/wp-content/uploads/2014/05/Final-Trust-Framework-20140429-web.pdf
+* http://openpds.media.mit.edu/documents/System_Rules.pdf
+
 * Harmonized Development of Legal and Regulatory Systems for E-commerce in ... - United Nations. Economic and Social Commission for Asia and the Pacific - Google Books
 https://books.google.com/books?id=kzCCbZ-3s4EC&pg=PA50&lpg=PA50&dq=digital+legal+entity&source=bl&ots=Pf8CNZleVP&sig=Lt5OGTnbLWEl61uBu4BwaNiWidA&hl=en&sa=X&ved=0ahUKEwi5k_fzk-HOAhXKFh4KHZW9CYAQ6AEIPDAE#v=onepage&q=digital%20legal%20entity&f=false
 * Data diagnostics for legal entity, Cognitive data automation, Hierarchy data cleansing - Accelerator Solutions
