@@ -1,4 +1,4 @@
-Other homes of parts of the project:
+## Other homes of parts of the project:
 
 * https://github.com/HumanDynamics/loan-hack
 * https://github.com/HumanDynamics/BlockCreditUnion
@@ -6,7 +6,20 @@ Other homes of parts of the project:
 * https://law.mit.edu/automated-credit-union
 * http://computablelaw.org
 
-## Potential Longer Term Architecture Resources:
+## Relevant conceptual sketches of automated legal entities that are also autonomous
+
+**The Original DAOHub**
+
+* https://github.com/DAOhub/framework/wiki/Lions-and-CorpBots-and-DAOs---Oh-Wow!
+* https://github.com/DAOhub/framework/wiki/Potential-Success-Metrics
+* https://github.com/DAOhub/framework/wiki/Further-Clarifying-Expected-Prototype-Scenarios-and-Outcomes
+
+**Relevant Legal Wrappers of Distributed Networks**
+* http://csrc.nist.gov/publications/drafts/nistir-7924/draft_nistir_7924.pdf
+* http://idfederation.org/wp-content/uploads/2014/05/Final-Trust-Framework-20140429-web.pdf
+* http://openpds.media.mit.edu/documents/System_Rules.pdf
+
+## Potential longer term architecture resources:
 
 Clojure/Datomic AWS/Microservices Nubank Example FI Architectural Approach:
 
@@ -33,10 +46,6 @@ Parking Lot:
 
 * https://github.com/HumanDynamics/LegalEntity/wiki/Notional-Architectural-Approach
 * http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2485711&download=yes
-
-* http://csrc.nist.gov/publications/drafts/nistir-7924/draft_nistir_7924.pdf
-* http://idfederation.org/wp-content/uploads/2014/05/Final-Trust-Framework-20140429-web.pdf
-* http://openpds.media.mit.edu/documents/System_Rules.pdf
 
 * Harmonized Development of Legal and Regulatory Systems for E-commerce in ... - United Nations. Economic and Social Commission for Asia and the Pacific - Google Books
 https://books.google.com/books?id=kzCCbZ-3s4EC&pg=PA50&lpg=PA50&dq=digital+legal+entity&source=bl&ots=Pf8CNZleVP&sig=Lt5OGTnbLWEl61uBu4BwaNiWidA&hl=en&sa=X&ved=0ahUKEwi5k_fzk-HOAhXKFh4KHZW9CYAQ6AEIPDAE#v=onepage&q=digital%20legal%20entity&f=false
